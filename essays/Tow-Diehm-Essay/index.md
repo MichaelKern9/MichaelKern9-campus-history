@@ -40,21 +40,10 @@ The Tow Diehm Athletic Faciliy shows how UNM athletics went from depending on on
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
 
-{% include images/figure.html
-  class="img-center"
-  width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
-%}
-
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
-
 ## What Changed
 
-Use this section to explain change over time. What did your topic used to be? How did people use it, describe it, fund it, argue about it, rename it, neglect it, preserve it, or forget it?
-
-This is a good place to connect your specific topic to a larger campus pattern: enrollment growth, architecture, student life, race, gender, labor, protest, public memory, administration, technology, or access.
-
+Over time the facility was given more upgrades and funding. Funding has continued thanks to Tow Diehm and his lifes work. There has now been over $10 million dollars in upgrades since first opening.
+This is all part of a bigger picture though. Allowing universites to flourish at sports brings in so much momey for the school. Investing is where it starts and you will see the results over time. This also brings more students to the school giving it more life. Over time it becomes tradition and the school becomes known widely.
 <!-- Carousel: use when you have three or more images that belong together but do not
      each need their own paragraph. Images are split on commas, captions on the | character.
      Carousel captions are plain text: Markdown links will NOT work here, so write out
